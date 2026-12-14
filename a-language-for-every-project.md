@@ -40,7 +40,7 @@ The idea isn't new. Language-oriented programming, intentional programming, lang
 
 ## What's changed: the genies write the code
 
-What has changed is the thing Beck is writing about: how fast a model can write code. A grammar, a checker, an interpreter and projections are well-understood, regular kinds of program, exactly what current models write well. Tooling that used to be a project before the project is now weeks of work alongside it.
+What has changed is the thing Beck is writing about: how fast a model can write code. A grammar, a checker, an interpreter and projections are well-understood, regular kinds of program, exactly what current models write well.[^workbenches] Tooling that used to be a project before the project is now weeks of work alongside it.
 
 What doesn't go away is deciding what the language should say: which concepts the domain has, and what must be impossible to write. That is design, and it should stay human work. It is also the work most worth a person's attention.
 
@@ -79,6 +79,8 @@ That is DDD's own question, asked once more. Evans told us to find the language,
 [^lop]: Martin Ward, "Language Oriented Programming", *Software — Concepts and Tools* (1994); Charles Simonyi's Intentional Software; [JetBrains MPS](https://www.jetbrains.com/mps/); Martin Fowler, ["Language Workbenches: The Killer-App for Domain Specific Languages?"](https://martinfowler.com/articles/languageWorkbench.html) (2005) and [*Domain-Specific Languages*](https://martinfowler.com/books/dsl.html) (2010).
 
 [^smf]: Markus Voelter, Federico Tomassetti and Sergej Koščejev, [*Subject Matter First*](https://subjectmatterfirst.org/), a manifesto with a public list of signatories, among them Jos Warmer, a co-creator of Freon. It argues for "toolifying the core of a domain with tailored tools", and names large, long-lived domains with regular change, such as insurance, healthcare, tax and law, as where this fits best.
+
+[^workbenches]: That holds best where the language itself is defined in text. Freon defines a language in a few text files, which a model can read and change like any other code. JetBrains MPS, where much of the language community works, defines languages in its own projectional editors and stores them as XML keyed by node IDs, which a model writes poorly.
 
 [^parnas]: David L. Parnas, "On the Design and Development of Program Families", *IEEE Transactions on Software Engineering* SE-2(1), 1976.
 
