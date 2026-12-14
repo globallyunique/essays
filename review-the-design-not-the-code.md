@@ -65,7 +65,7 @@ Beck asks what a genie that serves its human would look like. Part of my answer 
 
 ---
 
-[^beck]: Kent Beck, ["Human Needs >> Genie Needs"](https://newsletter.kentbeck.com/p/human-needs-genie-needs), *Software Design: Tidy First?*, 4 December 2026. The first post in a series that takes human needs one at a time and asks what a genie that meets each would look like. Beck does not propose domain languages; this essay is my answer to the question he poses.
+[^beck]: Kent Beck, ["Human Needs &gt;&gt; Genie Needs"](https://newsletter.kentbeck.com/p/human-needs-genie-needs), *Software Design: Tidy First?*, 4 December 2026. The first post in a series that takes human needs one at a time and asks what a genie that meets each would look like. Beck does not propose domain languages; this essay is my answer to the question he poses.
 
 [^projectional]: Markus Voelter sets out projectional editing, and why it suits domain experts who are not programmers, in [*Generic Tools, Specific Languages*](https://voelter.de/data/pub/VoelterDissertation.pdf) (PhD thesis, TU Delft, 2014).
 

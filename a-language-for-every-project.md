@@ -68,7 +68,7 @@ That is DDD's own question, asked once more. Evans told us to find the language,
 
 ---
 
-[^beck]: Kent Beck, ["Human Needs >> Genie Needs"](https://newsletter.kentbeck.com/p/human-needs-genie-needs), *Software Design: Tidy First?*, 4 December 2026. The first post in a series that takes human needs one at a time and asks what a genie that meets each would look like. Beck does not propose domain languages; this essay is my answer to the question he poses.
+[^beck]: Kent Beck, ["Human Needs &gt;&gt; Genie Needs"](https://newsletter.kentbeck.com/p/human-needs-genie-needs), *Software Design: Tidy First?*, 4 December 2026. The first post in a series that takes human needs one at a time and asks what a genie that meets each would look like. Beck does not propose domain languages; this essay is my answer to the question he poses.
 
 [^evans]: Eric Evans, *Domain-Driven Design: Tackling Complexity in the Heart of Software* (Addison-Wesley, 2003).
 
