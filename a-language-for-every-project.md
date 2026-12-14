@@ -1,6 +1,6 @@
 # A Language for Every Project
 
-*Domain-Driven Design asks a team to share one language with the experts it builds for. Building that language for real used to cost too much. Fast code generation has removed most of that cost, and the payoff starts as soon as the tests are written in it.*
+*Domain-Driven Design asks programmers and domain experts to share one language. Building that language for real used to cost too much. Fast code generation has removed most of that cost, and the payoff starts as soon as the tests are written in it.*
 
 By Mike Vogel
 
